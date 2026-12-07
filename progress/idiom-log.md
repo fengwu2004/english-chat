@@ -1,7 +1,37 @@
 # Idiom Learning Log
 
 Created: 2026-10-16. Rules: [idiom-learning](../openspec/specs/idiom-learning/spec.md).
-Catalogue: [119 approved expressions](../vocabulary/idioms.md).
+Learning list: [original 50 idioms](../openspec/specs/idiom-learning/spec.md#fixed-learning-list).
+Historical catalogue: [reference expressions and IDs](../vocabulary/idioms.md).
+
+## Active learning scope
+
+The original 50 in OpenSpec govern future idiom lessons. For review, match
+each expression to its practice evidence using the OpenSpec mapping. The
+session and stage notes below record work under the earlier catalogue.
+The six-item missed queue I006/I016/I017/I018/I019/I030 has no
+intersection with the original 50. Historical results still document the
+learner's practice on those expressions.
+
+## Current session — 2026-12-07
+
+- Scope corrected after the learner questioned whether I031–I035 had been
+  learned: recorded practice supports I001–I030 only. The initial request for
+  "50 previously learned idioms" did not establish prior study of I031–I050;
+  mapping that number to the catalogue's first fifty was the coach's assumption.
+- Review scope: I001–I030, all now attempted in catalogue order.
+- Initial pass complete: 0 untested, 30 assessed, 24 correct expression recalls,
+  6 missed (I006/I016/I017/I018/I019/I030).
+- I031–I035 prompts are withdrawn without scoring. The learner's "不会" in
+  this scope question is not counted as five misses. I031–I050 remain deferred;
+  no historical learning, new mastery, or stage expansion is inferred.
+- Learner confirmed that I031–I035 were entirely new to them on December 7.
+  Record the explanation in this chat as first exposure, with no scored attempt.
+- Next task: review only the six missed previously learned items, in batches
+  of five then one. No outstanding initial-pass prompts.
+- Earlier December entries retain the original fifty-item assumption as history;
+  this correction supersedes that administrative scope without changing scores.
+- Permanent stage rules and phrasal-verb pools remain intact.
 
 ## Current stage
 
@@ -69,8 +99,8 @@ before unlocking the next ten. Deferred items are not eligible practice targets.
 | I003 | change your mind | Correct | Passed expression-only, 2026-10-23; sentence use unassessed | Later varied review as needed |
 | I004 | have no idea | Correct | Passed expression-only, 2026-10-23; sentence use unassessed | Later varied review as needed |
 | I005 | no big deal | Recalled | Passed expression-only, 2026-10-26; sentence use unassessed | 2026-11-12 or after missed-only pass completion, whichever is later |
-| I006 | take your time | Correct | Passed expression-only, 2026-10-26; sentence use unassessed | Later varied review as needed |
-| I007 | you never know | Recalled | Passed expression-only, 2026-10-27; sentence use unassessed | 2026-11-12 or after missed-only pass completion, whichever is later |
+| I006 | take your time | Missed | Passed expression-only, 2026-10-26; sentence use unassessed | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| I007 | you never know | Recalled | Passed expression-only, 2026-10-27; sentence use unassessed | Later varied review as needed |
 | I008 | be up to someone | Correct | Passed expression-only, 2026-10-26; sentence use unassessed | Later varied review as needed |
 | I009 | so far, so good | Correct | Passed expression-only, 2026-10-23; sentence use unassessed | Later varied review as needed |
 | I010 | give someone a hand | Correct | Passed expression-only, 2026-10-26; sentence use unassessed | Later varied review as needed |
@@ -79,11 +109,11 @@ before unlocking the next ten. Deferred items are not eligible practice targets.
 | I013 | make up your mind | Correct | Passed expression-only, 2026-10-27; sentence use unassessed | 2026-10-29 or after sentence-use pass completion, whichever is later |
 | I014 | take something for granted | Correct | Passed expression-only, 2026-10-26; sentence use unassessed | Later varied review as needed |
 | I015 | get on someone's nerves | Correct | Passed expression-only, 2026-10-26; sentence use unassessed | Later varied review as needed |
-| I016 | give someone a break | Correct | Passed expression-only, 2026-10-27; sentence use unassessed | Later varied review as needed |
-| I017 | be a big deal | Correct | Passed expression-only, 2026-10-23; sentence use unassessed | Later varied review as needed |
-| I018 | be worth it | Recalled | Passed expression-only, 2026-10-23; sentence use unassessed | 2026-11-12 or after missed-only pass completion, whichever is later |
-| I019 | make a difference | Correct | Passed expression-only, 2026-10-26; sentence use unassessed | Later varied review as needed |
-| I020 | go wrong | Correct | Passed contextual target check, 2026-10-28; separate sentence issues recorded | 2026-10-30 |
+| I016 | give someone a break | Missed | Passed expression-only, 2026-10-27; sentence use unassessed | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| I017 | be a big deal | Missed | Passed expression-only, 2026-10-23; sentence use unassessed | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| I018 | be worth it | Missed | Passed expression-only, 2026-10-23; sentence use unassessed | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| I019 | make a difference | Missed | Passed expression-only, 2026-10-26; sentence use unassessed | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| I020 | go wrong | Correct | Passed contextual target check, 2026-10-28; separate sentence issues recorded | Later varied review as needed |
 | I021 | get something wrong | Correct | Passed expression-only, 2026-10-23; sentence use unassessed | Later varied review as needed |
 | I022 | get the hang of something | Correct | Passed expression-only, 2026-10-27; sentence use unassessed | 2026-10-29 or after sentence-use pass completion, whichever is later |
 | I023 | be in good shape | Correct | Passed expression-only, 2026-10-26; sentence use unassessed | Later varied review as needed |
@@ -93,7 +123,7 @@ before unlocking the next ten. Deferred items are not eligible practice targets.
 | I027 | all of a sudden | Correct | Passed expression-only, 2026-10-23; sentence use unassessed | Later varied review as needed |
 | I028 | in the long run | Correct | Passed expression-only, 2026-10-26; sentence use unassessed | Later varied review as needed |
 | I029 | at the end of the day | Recalled | Passed expression-only, 2026-10-26; sentence use unassessed | 2026-11-12 or after missed-only pass completion, whichever is later |
-| I030 | off the top of your head | Recalled | Passed expression-only, 2026-10-27; sentence use unassessed | 2026-11-12 |
+| I030 | off the top of your head | Missed | Passed expression-only, 2026-10-27; sentence use unassessed | 2026-12-09 or after fifty-item pass completion, whichever is later |
 
 ## Attempt evidence (append only)
 
@@ -268,6 +298,38 @@ Catalogue examples are not learner evidence. Attempts below distinguish expressi
 | 2026-11-10 | I029 | Six-item missed-only review batch 1; expression-only in changed context | at the end of the day | Correct expression recall | spontaneous (controlled meaning-cued recall only; prior same-day feedback) | None | 2026-11-12 or after missed-only pass completion, whichever is later |
 | 2026-11-10 | I030 | Six-item missed-only review final item; expression-only in changed context | off the top of your head | Correct expression recall; prior wording and order corrected | spontaneous (controlled meaning-cued recall only; prior same-day feedback) | None | Varied checks around November 12, 14 and 17 |
 
+| 2026-11-26 | I019 | Target-free everyday chat about morning coffee | a cup of coffee in the morning will make a different to my day | Intended expression recognizable; incorrect word form | spontaneous (incidental use in chat) | Adjective different in place of noun difference | Varied independent check around November 28, November 30, and December 3 if reviewing idioms |
+| 2026-12-07 | I001 | Fifty-item review batch 1; expression-only, collected across two messages | make sense | Correct expression recall; sentence use not assessed | spontaneous (controlled meaning-cued recall only) | None; base forms and pronoun variants accepted | Later varied checks as needed; approximately December 9, 11, and 14 for fragile items |
+| 2026-12-07 | I002 | Fifty-item review batch 1; expression-only, collected across two messages | keep it in mind | Correct expression recall; sentence use not assessed | spontaneous (controlled meaning-cued recall only) | None; base forms and pronoun variants accepted | Later varied checks as needed; approximately December 9, 11, and 14 for fragile items |
+| 2026-12-07 | I003 | Fifty-item review batch 1; expression-only, collected across two messages | change my mind | Correct expression recall; sentence use not assessed | spontaneous (controlled meaning-cued recall only) | None; base forms and pronoun variants accepted | Later varied checks as needed; approximately December 9, 11, and 14 for fragile items |
+| 2026-12-07 | I004 | Fifty-item review batch 1; expression-only, collected across two messages | have no idea | Correct expression recall; sentence use not assessed | spontaneous (controlled meaning-cued recall only) | None; base forms and pronoun variants accepted | Later varied checks as needed; approximately December 9, 11, and 14 for fragile items |
+| 2026-12-07 | I005 | Fifty-item review batch 1; expression-only, collected across two messages | it's no big deal | Correct expression recall; sentence use not assessed | spontaneous (controlled meaning-cued recall only) | None; base forms and pronoun variants accepted | Later varied checks as needed; approximately December 9, 11, and 14 for fragile items |
+| 2026-12-07 | I006 | Fifty-item review batch 2; expression-only meaning-cued recall | slow down | Target not recalled; related expression | spontaneous (controlled meaning-cued recall only) | Natural expression for reducing speed, but not target take your time for no need to rush | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| 2026-12-07 | I007 | Fifty-item review batch 2; expression-only meaning-cued recall | you never know | Correct expression recall | spontaneous (controlled meaning-cued recall only) | None | Later varied review as needed |
+| 2026-12-07 | I008 | Fifty-item review batch 2; expression-only meaning-cued recall | up to you | Correct expression recall | spontaneous (controlled meaning-cued recall only) | None; phrase-only form accepted | Later varied review as needed |
+| 2026-12-07 | I009 | Fifty-item review batch 2; expression-only meaning-cued recall | so far, so good | Correct expression recall | spontaneous (controlled meaning-cued recall only) | None | Later varied review as needed |
+| 2026-12-07 | I010 | Fifty-item review batch 2; expression-only meaning-cued recall | give me a hand | Correct expression recall | spontaneous (controlled meaning-cued recall only) | None; pronoun variant accepted | Later varied review as needed |
+| 2026-12-07 | I011 | Fifty-item review batch 3; expression-only meaning-cued recall | keep an eye on [trailing encoded space ignored] | Correct expression recall; sentence use unassessed | spontaneous (controlled meaning-cued recall only) | None; pronoun/placeholders accepted; encoded whitespace ignored | Later varied review as needed |
+| 2026-12-07 | I012 | Fifty-item review batch 3; expression-only meaning-cued recall | keep in touch | Correct expression recall; sentence use unassessed | spontaneous (controlled meaning-cued recall only) | None; pronoun/placeholders accepted; encoded whitespace ignored | Later varied review as needed |
+| 2026-12-07 | I013 | Fifty-item review batch 3; expression-only meaning-cued recall | make up my mind | Correct expression recall; sentence use unassessed | spontaneous (controlled meaning-cued recall only) | None; pronoun/placeholders accepted; encoded whitespace ignored | Later varied review as needed |
+| 2026-12-07 | I014 | Fifty-item review batch 3; expression-only meaning-cued recall | take sth for granted | Correct expression recall; sentence use unassessed | spontaneous (controlled meaning-cued recall only) | None; pronoun/placeholders accepted; encoded whitespace ignored | Later varied review as needed |
+| 2026-12-07 | I015 | Fifty-item review batch 3; expression-only meaning-cued recall | get on my nerves | Correct expression recall; sentence use unassessed | spontaneous (controlled meaning-cued recall only) | None; pronoun/placeholders accepted; encoded whitespace ignored | Later varied review as needed |
+| 2026-12-07 | I016 | Fifty-item review batch 4; expression-only meaning-cued recall | [blank; number 16 only] | Missed / incorrect fixed expression | — (no production) | No recall / blank | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| 2026-12-07 | I017 | Fifty-item review batch 4; expression-only meaning-cued recall | it's big deal | Missed / incorrect fixed expression | unhinted controlled meaning-cued attempt | Missing article a: it is a big deal | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| 2026-12-07 | I018 | Fifty-item review batch 4; expression-only meaning-cued recall | worth the result | Missed / incorrect fixed expression | unhinted controlled meaning-cued attempt | Target meaning/construction: be worth it for time/effort being justified by the result | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| 2026-12-07 | I019 | Fifty-item review batch 4; expression-only meaning-cued recall | make a different | Missed / incorrect fixed expression | unhinted controlled meaning-cued attempt | Word form: difference is a noun; different is an adjective | 2026-12-09 or after fifty-item pass completion, whichever is later |
+| 2026-12-07 | I020 | Fifty-item review batch 4; expression-only meaning-cued recall | go wrong | Correct expression recall | unhinted controlled meaning-cued attempt | None | Later varied review as needed |
+| 2026-12-07 | I021 | Fifty-item review batch 5; expression-only meaning-cued recall | get it wrong | Correct expression recall; full sentence not assessed | spontaneous (controlled meaning-cued recall only) | None; pronouns, placeholders and base forms accepted | Later varied review as needed |
+| 2026-12-07 | I022 | Fifty-item review batch 5; expression-only meaning-cued recall | get the hang of sth | Correct expression recall; full sentence not assessed | spontaneous (controlled meaning-cued recall only) | None; pronouns, placeholders and base forms accepted | Later varied review as needed |
+| 2026-12-07 | I023 | Fifty-item review batch 5; expression-only meaning-cued recall | in good shape | Correct expression recall; full sentence not assessed | spontaneous (controlled meaning-cued recall only) | None; pronouns, placeholders and base forms accepted | Later varied review as needed |
+| 2026-12-07 | I024 | Fifty-item review batch 5; expression-only meaning-cued recall | more or less | Correct expression recall; full sentence not assessed | spontaneous (controlled meaning-cued recall only) | None; pronouns, placeholders and base forms accepted | Later varied review as needed |
+| 2026-12-07 | I025 | Fifty-item review batch 5; expression-only meaning-cued recall | every now and then | Correct expression recall; full sentence not assessed | spontaneous (controlled meaning-cued recall only) | None; pronouns, placeholders and base forms accepted | Later varied review as needed |
+| 2026-12-07 | I026 | Fifty-item review batch 6; expression-only meaning-cued recall | sooner or later | Correct expression recall | spontaneous (controlled meaning-cued recall only) | None | Later varied review as needed |
+| 2026-12-07 | I027 | Fifty-item review batch 6; expression-only meaning-cued recall | all of a sudden | Correct expression recall | spontaneous (controlled meaning-cued recall only) | None | Later varied review as needed |
+| 2026-12-07 | I028 | Fifty-item review batch 6; expression-only meaning-cued recall | in the long run | Correct expression recall | spontaneous (controlled meaning-cued recall only) | None | Later varied review as needed |
+| 2026-12-07 | I029 | Fifty-item review batch 6; expression-only meaning-cued recall | at the end of the day | Correct expression recall | spontaneous (controlled meaning-cued recall only) | None | Later varied review as needed |
+| 2026-12-07 | I030 | Fifty-item review batch 6; expression-only meaning-cued recall | [blank; number 30 only] | Missed | — (no production) | No recall / blank | 2026-12-09 or after fifty-item pass completion, whichever is later |
+
 ## Stage history (append only)
 
 | Date | Event | Scope | Attempted | Correct | Missed | Next action |
@@ -319,3 +381,12 @@ Catalogue examples are not learner evidence. Attempts below distinguish expressi
 | 2026-11-10 | Remaining-item review batch 5 and pass completion | I026–I030 | 5 | 3 | 2 | Pass totals 19/25. Six review targets I001/I005/I007/I018/I029/I030; next missed-only review, five then one, normally from November 12. No expansion or new independent sentence scores. |
 | 2026-11-10 | Six-item missed-only review batch 1 | I001/I005/I007/I018/I029 | 5 | 5 | 0 | Final item I030 remains; expression recall only, no delayed or contextual mastery claims. |
 | 2026-11-10 | Six-item missed-only review final item and completion | I030 | 1 | 1 | 0 | Pass total 6/6; all 30 recalled across focused review, remaining-item pass and follow-up. No delayed mastery claim or scope expansion. |
+| 2026-12-07 | Fifty-item review initialized at learner request | Current catalogue I001–I050 | 0 | 0 | 0 | I001–I005 presented; expression-only recall. Historical evidence exists for first thirty; I031–I050 included by explicit scope override without invented mastery. |
+| 2026-12-07 | Fifty-item review batch 1 | I001–I005 | 5 | 5 | 0 | 45 untested; continue I006–I010. Expression-only score; no full-sentence mastery claim or changes to phrasal-verb pools. |
+| 2026-12-07 | Fifty-item review batch 2 | I006–I010 | 5 | 4 | 1 | Cumulative 9/10; 40 untested. I006 for post-pass review; distinguish take your time from slow down. Continue I011–I015. |
+| 2026-12-07 | Fifty-item review batch 3 | I011–I015 | 5 | 5 | 0 | Cumulative 14/15; 35 untested. Ignore encoded whitespace; continue I016–I020. |
+| 2026-12-07 | Fifty-item review batch 4 | I016–I020 | 5 | 1 | 4 | Cumulative 15/20; 30 untested. I016 blank; I017 article, I018 worth it, I019 difference word form. Continue I021–I025; review misses after full pass. |
+| 2026-12-07 | Fifty-item review batch 5 | I021–I025 | 5 | 5 | 0 | Cumulative 20/25; 25 untested. Continue I026–I030; missed queue unchanged. |
+| 2026-12-07 | Fifty-item review batch 6 | I026–I030 | 5 | 4 | 1 | Cumulative 24/30; I030 blank; 20 untested. Continue I031–I035 under explicit fifty-item scope; do not infer prior mastery. |
+| 2026-12-07 | Review scope corrected after learner questions prior learning | I001–I030 only; I031–I035 withdrawn unscored | 0 | 0 | 0 | No recorded practice for I031–I050. First-thirty pass is complete at 24/30; six misses I006/I016/I017/I018/I019/I030 remain. Do not count unfamiliar prompts as learner errors. |
+| 2026-12-07 | Learner confirms first exposure to five planned idioms | I031–I035 | 0 | 0 | 0 | Meanings and examples shown after the learner asked for answers. No scored attempt. Current review remains I001–I030. |

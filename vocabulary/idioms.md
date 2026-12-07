@@ -17,16 +17,13 @@ The previous 120-row chat list repeated “easier said than done” at 45 and 60
 Keep it once as I045; former items 61–120 are now I060–I119. The first thirty
 items retain their order. Stable IDs identify targets, not frequency ranks.
 
-## Learning plan
+## Using this reference
 
-- Initial stage: I001–I030, six batches of five.
-- Later stages: I031–I040, I041–I050, and so on, ending with I111–I119.
-- Later stages remain deferred until the current stage passes its completion
-  checks under [the idiom specification](../openspec/specs/idiom-learning/spec.md).
-- Current status and all attempt evidence live in [the idiom log](../progress/idiom-log.md).
-- These examples are reference material, not learner attempts or model answers
-  to display before a retrieval exercise. Use different contexts in exercises.
-- Do not move catalogue items into the phrasal-verb pools.
+- The [idiom specification](../openspec/specs/idiom-learning/spec.md) contains
+  the fixed 50-item learning list and its numbering.
+- The IDs below link to historical evidence in the [idiom log](../progress/idiom-log.md).
+  The bands preserve the expanded catalogue's historical grouping.
+- Use the examples for reference and vary the contexts in retrieval exercises.
 
 ## Band 1 — initial thirty
 

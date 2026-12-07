@@ -1,3 +1,5 @@
+> Historical proposal for the expanded catalogue. The live idiom specification now uses the original 50-item list.
+
 ## Why
 
 The learner approved a separate idiom track, starting with the first 30 items

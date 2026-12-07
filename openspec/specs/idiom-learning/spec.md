@@ -2,55 +2,119 @@
 
 ## Purpose
 
-Activate common idioms and conventional expressions through staged writing and
-speaking practice, beginning with catalogue items I001–I030.
+Activate the original 50 common idioms through staged practice and review.
+
+## Fixed learning list
+
+These are the original 50 expressions in their original order. The number in
+this table is the learning-list number. The historical ID links evidence in
+the [idiom log](../../../progress/idiom-log.md) and entries in the
+[reference catalogue](../../../vocabulary/idioms.md). I033 is the reference
+entry for the variant “get straight to the point.” For items 10 and 15, use
+the exact expression and its learning-list number when recording new evidence.
+
+| List number | Expression | Historical ID |
+|---:|---|---|
+| 1 | a piece of cake | I047 |
+| 2 | no big deal | I005 |
+| 3 | under the weather | I056 |
+| 4 | on the fence | I057 |
+| 5 | up in the air | I043 |
+| 6 | a long shot | I042 |
+| 7 | out of the blue | I041 |
+| 8 | once in a blue moon | I095 |
+| 9 | around the clock | I096 |
+| 10 | at the last minute | — |
+| 11 | break the ice | I051 |
+| 12 | hit it off | I052 |
+| 13 | see eye to eye | I053 |
+| 14 | be on the same page | I031 |
+| 15 | get the wrong end of the stick | — |
+| 16 | beat around the bush | I089 |
+| 17 | get straight to the point | I033 |
+| 18 | read between the lines | I086 |
+| 19 | take something with a grain of salt | I087 |
+| 20 | give someone the benefit of the doubt | I088 |
+| 21 | get the ball rolling | I060 |
+| 22 | learn the ropes | I061 |
+| 23 | get the hang of something | I022 |
+| 24 | be back to square one | I065 |
+| 25 | be on the right track | I032 |
+| 26 | hit a wall | I066 |
+| 27 | cut corners | I063 |
+| 28 | go the extra mile | I062 |
+| 29 | be on the ball | I064 |
+| 30 | call it a day | I039 |
+| 31 | have a lot on your plate | I036 |
+| 32 | be in over your head | I067 |
+| 33 | bite off more than you can chew | I068 |
+| 34 | be in the same boat | I046 |
+| 35 | be in hot water | I069 |
+| 36 | be on thin ice | I100 |
+| 37 | be a pain in the neck | I048 |
+| 38 | get cold feet | I071 |
+| 39 | bite the bullet | I072 |
+| 40 | the last straw | I070 |
+| 41 | cost an arm and a leg | I090 |
+| 42 | break the bank | I091 |
+| 43 | make ends meet | I092 |
+| 44 | a rule of thumb | I040 |
+| 45 | play it by ear | I073 |
+| 46 | cross that bridge when you come to it | I116 |
+| 47 | the ball is in your court | I074 |
+| 48 | be easier said than done | I045 |
+| 49 | be a blessing in disguise | I106 |
+| 50 | be the tip of the iceberg | I107 |
 
 ## Requirements
 
-### Requirement: Fixed catalogue and honest ordering
+### Requirement: Fixed learning list
 
-The coach SHALL select idiom targets from `vocabulary/idioms.md` and SHALL
-describe its ordering as approximate frequency-informed learning priority,
-not a measured frequency ranking. The catalogue includes conventional
-expressions as well as figurative idioms.
+The coach SHALL use the exact 50 expressions above as the scope for idiom
+lessons and SHALL use the list numbers above whenever referring to an item by
+number. The order is the original teaching order.
 
-#### Scenario: Selecting idiom material
+#### Scenario: Preparing an idiom lesson
 
-- **WHEN** an idiom lesson is prepared
-- **THEN** the coach SHALL read this specification, the catalogue, and
-  `progress/idiom-log.md`
-- **AND** select only unlocked items, except mastered items used for later
-  retrieval or spontaneous-use checks
-- **AND** SHALL NOT add new catalogue targets without the learner's request
+- **WHEN** the learner requests idiom practice
+- **THEN** the coach SHALL read this specification and `progress/idiom-log.md`
+- **AND** select targets by matching the expression and any mapped historical ID
+- **AND** SHALL use `vocabulary/idioms.md` as a supplementary reference for
+  meanings, examples, and historical IDs
+- **AND** SHALL change the fixed learning list only at the learner's explicit request
 
-### Requirement: First thirty before gradual expansion
+### Requirement: Review eligibility
 
-The coach SHALL start with I001–I030 and SHALL expand by the next ten catalogue
-items only after the current stage is complete, unless the learner explicitly
-changes the scope. The final group MAY contain fewer than ten items.
+The coach SHALL select review targets only from the fixed list with recorded
+learner attempts from a learning session or assessed practice. Reading a list,
+receiving an explanation, and first exposure SHALL count only as exposure.
 
-#### Scenario: Initial learning stage
+#### Scenario: Requested review count exceeds the practiced set
 
-- **GIVEN** no idiom attempts have been assessed
-- **WHEN** the learner starts idiom practice
-- **THEN** the eligible targets SHALL be I001–I030, in catalogue order
-- **AND** I031–I119 SHALL remain deferred
-- **AND** reading the catalogue SHALL NOT count as an attempt or mastery
+- **WHEN** the learner requests more previously studied idioms than the log
+  supports within the fixed list
+- **THEN** the coach SHALL state how many are eligible and start with those
+- **AND** SHALL treat list entries without qualifying evidence as new learning
+- **AND** SHALL begin new material only if the learner requests it
+
+### Requirement: Staged learning within the fifty
+
+The coach SHALL start with list items 1–30 and then unlock 31–40 and 41–50 in
+order, unless the learner explicitly changes the session scope. Historical
+practice on matching expressions SHALL count toward the current stage.
 
 #### Scenario: Completing and expanding a stage
 
-- **GIVEN** every item in the current stage has been tested once
-- **AND** every missed item has subsequently been produced correctly and
-  naturally on an independent review after the full pass
-- **AND** every stage item has at least one independent correct natural use
-- **AND** each stage item has passed a later retrieval check in a changed
-  context, on a later date, without showing the English expression
-- **AND** a short target-free writing or speaking checkpoint has been assessed
-- **WHEN** the coach continues learning
-- **THEN** the coach SHALL report stage totals and unlock the next ten items
-- **AND** record the new stage and queue before presenting its exercises
-- **AND** SHALL NOT require every idiom to appear in the free response or
-  penalize natural wording that does not use an idiom
+- **GIVEN** the learner has attempted every item in the current stage
+- **AND** previously missed items have been used correctly on independent review
+- **AND** each item has evidence of correct natural use and a later retrieval
+  check in a changed context without showing the English expression
+- **AND** a short response with no named targets has been assessed
+- **WHEN** the learner continues to new material
+- **THEN** the coach SHALL report stage totals and record the next group before
+  presenting exercises
+- **AND** SHALL stop adding targets at item 50
+- **AND** SHALL accept natural free responses regardless of how many idioms appear
 
 ### Requirement: Batches and complete passes
 

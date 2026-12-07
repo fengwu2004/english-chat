@@ -3,14 +3,10 @@
 This project turns a locked list of 355 phrasal and multi-word verbs into a
 repeatable writing and speaking programme.
 
-It also supports staged learning of common idioms and conventional expressions.
-The catalogue lives in `vocabulary/idioms.md`; learning rules live in
-`openspec/specs/idiom-learning/spec.md`; status and evidence live in
-`progress/idiom-log.md`. Begin with I001–I030 in six batches of five. Complete
-the pass, review errors, and check varied retrieval and spontaneous use before
-unlocking the next ten. Frequency bands are approximate learning priorities,
-not measured ranks. The 119 unique entries preserve the previous list's first
-30 items and remove its duplicate of “easier said than done.”
+The original 50 idioms and their learning order are recorded in
+`openspec/specs/idiom-learning/spec.md`. Review uses recorded practice on
+those expressions in `progress/idiom-log.md`. The expanded
+`vocabulary/idioms.md` supplies reference material and historical IDs.
 
 ## One-time setup
 

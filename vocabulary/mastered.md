@@ -351,3 +351,12 @@ named or strongly cued; `spontaneous` means it was independently recalled.
 | talk into | 2026-11-26 | Spaced oral wrong-answer review (text) | spontaneous | She talked me into taking part in the training course. |
 | wear out | 2026-11-26 | Spaced oral wrong-answer review (text) | spontaneous | The six hours meeting without a stop really wore us out. |
 | wind up | 2026-11-26 | Spaced oral wrong-answer review (text) | spontaneous | The manager wound up the meeting after we discussed budget. |
+| pass on | 2026-11-26 | Spaced oral wrong-answer review (text) | spontaneous | Please pass on the message to the night-shift colleagues. |
+| push ahead | 2026-11-26 | Spaced oral wrong-answer review (text) | spontaneous | Despite facing oppositions, the team decided to push ahead with the project. |
+| push back | 2026-11-26 | Spaced oral wrong-answer review (text) | spontaneous | We had to push back the delivery time by 3 days. |
+| run across | 2026-11-30 | Spaced oral wrong-answer review (text) | spontaneous | I ran across an phone of my childhood while sorting through old documents. |
+| run through | 2026-11-30 | Spaced oral wrong-answer review (text) | spontaneous | Let's run through the key points before presentation. |
+| shut down | 2026-11-30 | Spaced oral wrong-answer review (text) | spontaneous | The company shut down the factory because of the loses for years. |
+| stand by | 2026-11-30 | Spaced oral wrong-answer review (text) | spontaneous | I will stand by her even if others don't agree with her. |
+| start over | 2026-11-30 | Spaced oral wrong-answer review (text) | spontaneous | We had to start it over as the file was't saved. |
+| throw out | 2026-12-01 | Spaced oral wrong-answer review (text) | spontaneous | The foods in fridge get bad and let's throw them out. |
